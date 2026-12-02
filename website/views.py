@@ -16,7 +16,3 @@ def home():
             
     return render_template('home.html')
 
-@views.route('/maintenance')
-def maintenance():
-    return render_template('maintenance.html')
-
