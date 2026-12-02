@@ -38,7 +38,8 @@ def create_app():
     if MAINTENANCE_MODE:
         app.config['SQLALCHEMY_DATABASE_URI'] = f"sqlite:///{DB_NAME}"
     else:
-        app.config['SQLALCHEMY_DATABASE_URI'] = os.environ.get('DATABASE_URL')
+        #app.config['SQLALCHEMY_DATABASE_URI'] = os.environ.get('DATABASE_URL')
+        app.config['SQLALCHEMY_DATABASE_URI'] = f"sqlite:///{DB_NAME}"
 
     # Fix old postgres scheme if present
     if app.config['SQLALCHEMY_DATABASE_URI'].startswith("postgres://"):
