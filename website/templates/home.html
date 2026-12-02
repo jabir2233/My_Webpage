@@ -71,12 +71,12 @@
   <div class="home-left">
     <h2>Hello! Myself,</h2>
     <h1 class="colored-name">Jabir Hossain</h1>
-    <h2>I’m a <span class="colored-text">Student</span> of BPSC</h2>
+    <h2>I’m a <span class="colored-text">Student</span> of BPATC(Bangladesh Public Admission Training Center)</h2>
 
     <p>
       Passionate about Python projects, web development, and automation.
-      Currently studying Class 10 (Science), ranked among top merit students
-      at BEPZA Public School and College. Based in Bangladesh.
+      Currently studying College, 1st year, Science, ranked among top merit students
+      at BPATC School and College. Based in Savar, Dhaka, Bangladesh.
     </p>
 
     <a href="#about" class="about-btn">About Me</a>
@@ -100,15 +100,28 @@
   <div class="about-text">
     <h2>About Me</h2>
     <p>
-      I’m a science student in Class 10 with a strong passion for programming
+      I’m a science student in Class 11 with a strong passion for programming
       and problem-solving. I enjoy building Python applications, web projects,
       and experimenting with automation tools. I believe consistency and
-      curiosity are my biggest strengths.
+      curiosity are my biggest strengths. Thanks to my supporting parents,
+      beloved teacher, and loving brother who helped me get my current strength.
     </p>
   </div>
 </section>
 
 <!-- PROJECTS -->
+  
+<div id="scratchContainer" style="display: none; margin-top: 15px;">
+    <iframe
+        src="https://scratch.mit.edu/projects/1233694200/embed"
+        allowtransparency="true"
+        width="485"
+        height="402"
+        frameborder="0"
+        scrolling="no"
+        allowfullscreen>
+    </iframe>
+</div>
 <section id="projects" class="projects">
   <h2>Projects</h2>
 
@@ -116,9 +129,15 @@
     <div class="project-card">
       <h3>Lemonoids Invasion™</h3>
       <p>A Game Based On Asteroids. Play Shoot Upgrade and More. Completely Done in Scratch Coding Engine.</p>
-      <button href="#">View Project</button>
+      <button onclick="showScratch()">View Project</button>
     </div>
 
+    <div class="project-card">
+      <h3>Flappy Box (Remastered)</h3>
+      <p>Introducing Flappy Box. A Remastered Game of Flappy Bird. Completely Done In Scratch. Try Now...</p>
+      <button onclick="window.open('https://jabir2233.github.io/Flappy_Box/')">View Project</button>
+    </div>
+    
     <div class="project-card">
       <h3>Raycasting Game</h3>
       <p>DOOM-style Python Game with Raycasting. Inspired by many YouTube Tutorials.
@@ -144,12 +163,6 @@
       <p>An Educational Project where The Code Can Brute force and troes password upto 20k times per second. </p>
       <button>Private Only(Restricted)</button>
     </div>
-
-    <div class="project-card">
-      <h3>Flappy Box (Remastered)</h3>
-      <p>Introducing Flappy Box. A Remastered Game of Flappy Bird. Completely Done In Scratch. Try Now...</p>
-      <button onclick="window.open('https://jabir2233.github.io/Flappy_Box/')">View Project</button>
-    </div>
     
   </div>
 </section>
@@ -158,7 +171,7 @@
 <section id="contact" class="contact">
   <h2>Contact</h2>
   <p>Email: jabirhossainshifat@gmail.com</p>
-  <p>Location: Dhaka, Bangladesh, Asia</p>
+  <p>Location: Savar(1349), Dhaka, Bangladesh, Asia</p>
 </section>
 
 <footer>
@@ -166,6 +179,11 @@
 </footer>
 
   <!-- Script -->
+  <script>
+    function showScratch() {
+      document.getElementById("scratchContainer").style.display = "block";
+    }
+  </script>
   <script src="{{ url_for('static', filename='home.js') }}"></script>
 </body>
 </html>
